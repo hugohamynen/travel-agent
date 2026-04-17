@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flightscanner"
+version = "0.1.0"
+description = "Autonomous Kayak and Google Flights price scraper."
+requires-python = ">=3.10"
+dependencies = [
+    "playwright>=1.49",
+    "typer>=0.12",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+flightscanner = "flightscanner.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
